@@ -19,6 +19,8 @@ export const TAG_DOT_COLORS: Record<string, [hue: number, chroma: number]> = {
   tech: [255, 0.06],
   misc: [70, 0.09],
   tailwindcss: [205, 0.08],
+  rust: [40, 0.1],
+  tauri: [80, 0.1],
 };
 
 export function tagDotColor(tag: string): string {
